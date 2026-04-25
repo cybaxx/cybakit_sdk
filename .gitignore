@@ -1,0 +1,4 @@
+rust_engine/target/
+android/app/src/main/jniLibs/
+*.so
+*.d

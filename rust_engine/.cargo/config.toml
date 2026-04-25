@@ -1,0 +1,8 @@
+# Android NDK toolchain linkers.
+# Update the NDK version path to match your local install:
+#   ls ~/Library/Android/sdk/ndk/
+[target.aarch64-linux-android]
+linker = "aarch64-linux-android26-clang"
+
+[target.x86_64-linux-android]
+linker = "x86_64-linux-android26-clang"
